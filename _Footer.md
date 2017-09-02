@@ -1,0 +1,1 @@
+Copyright (c) 2017 Jacobo Soffer. Licensed under GPL3. Part of the JSLK Documentation.
