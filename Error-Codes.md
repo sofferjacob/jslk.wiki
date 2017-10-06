@@ -1,7 +1,7 @@
-* 000: HAL Startup Error.
-* 001: GDT / IDT Startup Error.
-* 002: Couldn't start Physical Memory Allocator.
-* 003: Couldn't find memory map.
-* 004: Kernel Fault.
-* 005: Other / Unknown Error.
-* 420: Scheduled Error.
+* 0x00: HAL Startup Error.
+* 0x01: GDT / IDT Startup Error.
+* 0x02: Couldn't start Physical Memory Allocator.
+* 0x03: Couldn't load memory map.
+* 0x04: Non-recoverable exception.
+* 0x05: Other / Unknown Error.
+* 0x420: Scheduled Error.
