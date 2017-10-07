@@ -1,0 +1,1 @@
+The API documentation can be found[here.](https://sofferjacob.gitbooks.io/jslk-hal-api/content/).
